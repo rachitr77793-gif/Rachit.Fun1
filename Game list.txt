@@ -1,0 +1,41 @@
+🎮 Rachit.Fun final homepage games list with no change in code just removal of a few games 
+
+🖱️ 1.Clicker (DONE)  restored 
+
+✏️ 2.Draw (DONE)  restored 
+
+🐍 3.Snake (DONE)  restored 
+
+🏓 4.Pong (DONE)   restored 
+
+🧠 5.Memory (DONE)   restored 
+
+💣 6.Minesweeper (DONE)  restored 
+
+🌀 7.Maze Escape (DONE)   restored 
+
+🟦 8.Pixel Art (DONE)   restored 
+
+🎹 9.Piano (DONE)
+
+🌧️ 10.Emoji Rain (DONE)  restored 
+
+⭕ 11.Tic Tac Toe (DONE)  restored 
+
+🐤 12.Flappy (DONE)  restored 
+
+🔢 13.2048 (DONE)  restored 
+
+🧩 14.Tetris (relace of Stack Tower)   restored 
+
+🎯 15.Aim Trainer (DONE)   restored 
+
+🦖 16.Dino Run (relace of Archery)   restored 
+
+🚗 17.Car Race (DONE)   restored 
+
+🧱 18.Brick Breaker (DONE)   restored 
+
+🚀 19.Space Shooter (DONE) 
+
+⚡20.Fast Tab (DONE)   restored 
